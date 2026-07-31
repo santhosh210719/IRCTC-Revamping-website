@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRCTC Revamp</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-200 font-sans">
+
+  <!-- Main Container -->
+  <div class="w-[95%] mx-auto bg-white rounded-2xl mt-6 p-6 shadow-lg">
+
+    <!-- Navbar -->
+    <div class="flex justify-between items-center mb-6">
+      <div class="flex items-center gap-3">
+        <img src="./assests/Screenshot 2026-03-28 222334.png" alt="" class="w-10 h-12">
+        <h1 class="text-2xl font-bold text-purple-700">IRCTC</h1>
+      </div>
+
+      <ul class="hidden md:flex gap-10 text-gray-600 border border-purple-400 rounded-2xl px-3 py-2">
+        <li class="hover:text-purple-600 font-semibold ">Travel mode</li>
+        <li class="hover:text-purple-600 font-semibold ">Holidays</li>
+        <li class="hover:text-purple-600 font-semibold ">Order food</li>
+        <li class="hover:text-purple-600 font-semibold ">News</li>
+        <li class="hover:text-purple-600 font-semibold ">Agency login</li>
+      </ul>
+
+      <button class="bg-purple-600 text-white px-4 py-2 rounded-full">
+        Sign In
+      </button>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="relative rounded-3xl">
+      <img src="https://ik.imagekit.io/santhosh02/santhosh/91de31ffa097b96c863b9ea09787b3eb.jpg"
+        class="w-full h-[500px] object-cover">
+
+      <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center text-white">
+        <p class="text-sm ">Safety | Security | Punctuality</p>
+        <h1 class="text-4xl md:text-5xl font-bold mt-2">
+          Welcome to Indian Railway
+        </h1>
+      </div>
+    </div>
+
+    <!-- Booking Box -->
+    <div class="bg-white shadow-xl rounded-2xl p-6 -mt-16 relative  w-[90%] mx-auto">
+
+      <!-- Tabs -->
+      <div class="flex gap-6 text-gray-500 border-b pb-3">
+        <span class="hover:text-purple-600 font-semibold hover:border-b-2 hover:border-purple-600 pb-2 ">Train</span>
+        <span class="hover:text-purple-600 font-semibold hover:border-b-2 hover:border-purple-600 pb-2">Bus</span>
+        <span class="hover:text-purple-600 font-semibold hover:border-b-2 hover:border-purple-600 pb-2">Flight</span>
+        <span class="hover:text-purple-600 font-semibold hover:border-b-2 hover:border-purple-600 pb-2">PNR
+          Status</span>
+        <span class="hover:text-purple-600 font-semibold hover:border-b-2 hover:border-purple-600 pb-2">Live Train
+          Status</span>
+      </div>
+
+      <!-- Form -->
+      <div class="grid md:grid-cols-5 gap-4 mt-6">
+        <input type="text" placeholder="From" 
+          class="border p-3 rounded-full outline-none focus:ring-2 focus:ring-purple-400">
+
+        <input type="text" placeholder="To"
+          class="border p-3 rounded-full outline-none focus:ring-2 focus:ring-purple-400">
+
+        <input type="date" class="border p-3 rounded-full outline-none focus:ring-2 focus:ring-purple-400">
+
+        <select class="border p-3 rounded-full outline-none">
+          <option>All Class</option>
+          <option>Sleeper</option>
+          <option>AC</option>
+        </select>
+
+        <!-- Search Button -->
+        <button class="bg-purple-600 text-white rounded-full flex items-center justify-center text-xl">
+          🔍Search
+        </button>
+
+      </div>
+
+      <!-- Extra Options -->
+      <div class="mt-4 text-sm text-gray-600 flex flex-wrap gap-4">
+        <span>General</span>
+        <label><input type="checkbox"> Divyaang</label>
+        <label><input type="checkbox"> Railway Pass</label>
+      </div>
+
+    </div>
+
+  </div>
+  <!-- Holiday Section -->
+  <section class="w-[95%] mx-auto mt-20 px-4">
+
+    <!-- Heading -->
+    <div class="flex justify-between  mb-6">
+      <h2 class="text-2xl font-bold text-purple-600">Holiday Packages</h2>
+      <button class="text-grey-600 font-semibold hover:text-purple-400">View All →</button>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Kashmir Tour</h3>
+          <p class="text-gray-500 text-sm">5 Days / 4 Nights</p>
+          <p class="text-purple-600 font-semibold mt-2">₹15,999</p>
+          <button class="mt-3 bg-purple-600 text-white px-4 py-2 rounded-full w-full">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Goa Beach Holiday</h3>
+          <p class="text-gray-500 text-sm">4 Days / 3 Nights</p>
+          <p class="text-purple-600 font-semibold mt-2">₹9,999</p>
+          <button class="mt-3 bg-purple-600 text-white px-4 py-2 rounded-full w-full">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Kerala Backwaters</h3>
+          <p class="text-gray-500 text-sm">6 Days / 5 Nights</p>
+          <p class="text-purple-600 font-semibold mt-2">₹18,499</p>
+          <button class="mt-3 bg-purple-600 text-white px-4 py-2 rounded-full w-full">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- card-4 -->
+
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://ik.imagekit.io/santhosh02/santhosh/slider3.webp" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-lg">The Indian Panorama</h3>
+          <p class="text-gray-500 text-sm">7 Days / 6 Nights</p>
+          <p class="text-purple-600 font-semibold mt-2">₹15,999</p>
+          <button class="mt-3 bg-purple-600 text-white px-4 py-2 rounded-full w-full">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- card-5 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://ik.imagekit.io/santhosh02/santhosh/006-india-cultural-sites.webp"
+          class="h-48 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-lg">The Heritage of india</h3>
+          <p class="text-gray-500 text-sm">4 Days / 3 Nights</p>
+          <p class="text-purple-600 font-semibold mt-2">₹10,999</p>
+          <button class="mt-3 bg-purple-600 text-white px-4 py-2 rounded-full w-full">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- card-6 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://ik.imagekit.io/santhosh02/santhosh/GK-267184-national-animal-of-india-v2-1024x512.webp"
+          class="h-48 w-full object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Treasure of India</h3>
+          <p class="text-gray-500 text-sm">4 Days / 3 Nights</p>
+          <p class="text-purple-600 font-semibold mt-2">₹8999</p>
+          <button class="mt-3 bg-purple-600 text-white px-4 py-2 rounded-full w-full">
+            Book Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="w-[95%] mx-auto mt-20 ">
+    <!-- social-media -->
+    <div class=" text-black flex justify-center gap-10">
+      <div>
+        <h1>Get Connected With Us</h1>
+      </div>
+      <div class="flex gap-6">
+        <span>
+          <img src="./assests/instagram-1-svgrepo-com.svg" alt="" class="w-8"></span>
+        <span><img src="/assests/facebook-color-svgrepo-com.svg" alt="" class="w-8"></span>
+        <span><img src="/assests/twitter-svgrepo-com.svg" alt="" class="w-8"></span>
+        <span><img src="/assests/youtube-color-svgrepo-com.svg" alt="" class="w-8"></span>
+        <span><img src="" alt="" class="w-8"></span>
+
+      </div>
+    </div>
+
+    <div
+      class="flex flex-row 20 gap-20 mt-5 bg-gray-900 text-gray-400 px-16 py-10 justify-around font-semibold text-[15px] rounded-xl">
+      <!-- about -->
+      <div class="leading-7">
+        <h1 class="text-white">IRCTC Revamp</h1>
+        <p>A modern redesign of the IRCTC website <br> focused on better user experience,
+          <br>faster booking, and clean UI.
+        </p>
+      </div>
+      <!-- quick links -->
+      <div class="flex flex-col gap-5">
+        <h1 class="text-white">Qucik Links</h1>
+        <ul class="leading-7">
+          <li><a href="">Book Ticket</a></li>
+          <li><a href="">PNR Status</a></li>
+          <li><a href="">Train Schedule</a></li>
+          <li><a href="">Cancel Ticket</a></li>
+        </ul>
+      </div>
+
+
+      <!-- service -->
+      <div class="flex flex-col gap-5">
+        <h1 class="text-white">Service</h1>
+        <ul class="leading-7">
+          <li><a href="">Tour Package</a></li>
+          <li><a href="">Food on Train</a></li>
+          <li><a href="">Rail Neer</a></li>
+          <li><a href="">E-carting</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col ">
+        <h3 class="text-lg font-semibold text-white mb-4 ">Contact Us</h3>
+        <p class="text-sm">📍 New Delhi, India</p>
+        <p class="text-sm mt-2">📞 1234567890</p>
+        <p class="text-sm mt-2">✉ support@irctc.co.in</p>
+      </div>
+      <div class="flex gap-3 mt-4 text-lg">
+        <span class="cursor-pointer hover:text-white">🌐</span>
+        <span class="cursor-pointer hover:text-white">🐦</span>
+        <span class="cursor-pointer hover:text-white">📘</span>
+        <span class="cursor-pointer hover:text-white">📸</span>
+      </div>
+
+
+    </div>
+  </footer>
+
+</body>
+
+</html>
